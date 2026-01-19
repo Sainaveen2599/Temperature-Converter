@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Temperature Converter</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<div class="container">
+<h2>Temperature Converter</h2>
+
+<div class="input-group">
+    <label for="celsius">Celsius:</label>
+    <input type="text"id="celsius"> <!-- ✅ TODO: Add input for Celsius -->
+</div>
+
+<div class="input-group">
+    <label for="fahrenheit">Fahrenheit:</label>
+    <input type="text" id="fahrenheit" /> <!-- ✅ TODO: Add input for Fahrenheit -->
+</div>
+
+<button class="button" onclick="convertToFahrenheit()">Convert to Fahrenheit</button> <!-- ✅ TODO: Add button to convert Celsius to Fahrenheit -->
+<button class="button" onclick="convertToCelsius()">Convert to Celsius</button>     <!-- ✅ TODO: Add button to convert Fahrenheit to Celsius -->
+
+<div id="result"></div> <!-- ✅ TODO: Display converted temperature -->
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
